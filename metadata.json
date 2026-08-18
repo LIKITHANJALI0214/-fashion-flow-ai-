@@ -1,0 +1,6 @@
+{
+  "name": "WAREHOUSE IQ - Smart Fashion Fulfillment OS",
+  "description": "Enterprise smart fashion warehouse and order fulfillment system featuring intelligent inventory allocation, picking route optimization, exception triage, and real-time operations analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
